@@ -1,0 +1,123 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::hermestooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__hermestooling-Debug-b749c25d94a00c2560fe.json",
+					"name" : "ReactAndroid::hermestooling",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::jsctooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__jsctooling-Debug-9af1d6c9bff3cf41d3b2.json",
+					"name" : "ReactAndroid::jsctooling",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::jsi::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__jsi-Debug-32e83b2783ab52ceb495.json",
+					"name" : "ReactAndroid::jsi",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::reactnative::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__reactnative-Debug-c01560199108efc10cac.json",
+					"name" : "ReactAndroid::reactnative",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "common_flags::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-common_flags-Debug-0450ed917b33f12b812f.json",
+					"name" : "common_flags",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fbjni::fbjni::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fbjni__fbjni-Debug-a45a62f65f78bcb020ac.json",
+					"name" : "fbjni::fbjni",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-9ad1a58d4644cf6543fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "appmodules",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "appmodules::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmodules-Debug-51b881b4471b43505c8e.json",
+					"name" : "appmodules",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/Debug/183i22e1/x86_64",
+		"source" : "/Users/omtripathi/Desktop/dreamerscrowd/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

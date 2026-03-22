@@ -1,0 +1,123 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::hermestooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__hermestooling-RelWithDebInfo-7bbc988f649891d18946.json",
+					"name" : "ReactAndroid::hermestooling",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::jsctooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__jsctooling-RelWithDebInfo-267e99c782995a362dca.json",
+					"name" : "ReactAndroid::jsctooling",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::jsi::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__jsi-RelWithDebInfo-05421f7f4454e329f2dc.json",
+					"name" : "ReactAndroid::jsi",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ReactAndroid::reactnative::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ReactAndroid__reactnative-RelWithDebInfo-f53c6c2be14685f0338d.json",
+					"name" : "ReactAndroid::reactnative",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "common_flags::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-common_flags-RelWithDebInfo-0450ed917b33f12b812f.json",
+					"name" : "common_flags",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fbjni::fbjni::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fbjni__fbjni-RelWithDebInfo-a547f69d023e52061dec.json",
+					"name" : "fbjni::fbjni",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"build" : ".",
+					"jsonFile" : "directory-.-RelWithDebInfo-9ad1a58d4644cf6543fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "appmodules",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "appmodules::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmodules-RelWithDebInfo-42fad17b60dea54bf96a.json",
+					"name" : "appmodules",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/RelWithDebInfo/4e83e4u4/armeabi-v7a",
+		"source" : "/Users/omtripathi/Desktop/dreamerscrowd/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

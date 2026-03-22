@@ -1,0 +1,33 @@
+-- GLOB mismatch!
+The following files were added:
+  +/Users/omtripathi/Desktop/dreamerscrowd/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp
+CMake Deprecation Warning at /Users/omtripathi/Library/Android/sdk/ndk/26.1.10909125/build/cmake/android.toolchain.cmake:34 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/Debug/183i22e1/armeabi-v7a/CMakeFiles/4.2.0/CMakeSystem.cmake:6 (include)
+  CMakeLists.txt:28 (project)
+
+
+CMake Deprecation Warning at /Users/omtripathi/Library/Android/sdk/ndk/26.1.10909125/build/cmake/android-legacy.toolchain.cmake:34 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /Users/omtripathi/Library/Android/sdk/ndk/26.1.10909125/build/cmake/android.toolchain.cmake:54 (include)
+  /Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/Debug/183i22e1/armeabi-v7a/CMakeFiles/4.2.0/CMakeSystem.cmake:6 (include)
+  CMakeLists.txt:28 (project)
+
+
+CMake Error at /Users/omtripathi/Desktop/dreamerscrowd/node_modules/react-native-maps/android/src/main/jni/CMakeLists.txt:28 (target_compile_reactnative_options):
+  Unknown CMake command "target_compile_reactnative_options".
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

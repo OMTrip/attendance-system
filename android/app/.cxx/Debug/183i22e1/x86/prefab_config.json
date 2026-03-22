@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "prefabPath": "/Users/omtripathi/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "packages": [
+    "/Users/omtripathi/.gradle/caches/8.10.2/transforms/048a9198c639994520a968a95d3b7e8e/transformed/react-android-0.76.5-debug/prefab",
+    "/Users/omtripathi/Desktop/dreamerscrowd/node_modules/react-native-reanimated/android/build/intermediates/prefab_package/debug/prefab",
+    "/Users/omtripathi/.gradle/caches/8.10.2/transforms/69ef43be7c14726ce979c02c55fdf6ae/transformed/hermes-android-0.76.5-debug/prefab",
+    "/Users/omtripathi/.gradle/caches/8.10.2/transforms/94a91ab4c9f422160c68875f37a2a2f7/transformed/fbjni-0.6.0/prefab"
+  ]
+}

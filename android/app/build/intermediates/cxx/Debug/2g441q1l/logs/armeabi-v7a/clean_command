@@ -1,0 +1,4 @@
+/Users/omtripathi/Library/Android/sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/Debug/2g441q1l/armeabi-v7a \
+  clean

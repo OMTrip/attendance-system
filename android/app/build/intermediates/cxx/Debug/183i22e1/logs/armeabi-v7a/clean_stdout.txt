@@ -1,0 +1,6 @@
+ninja: Entering directory `/Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/Debug/183i22e1/armeabi-v7a'
+[0/2] Re-checking globbed directories...
+[1/2] Re-running CMake...
+-- Configuring incomplete, errors occurred!
+FAILED: [code=1] build.ninja /Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/Debug/183i22e1/armeabi-v7a/cmake_install.cmake 
+/Users/omtripathi/Library/Android/sdk/cmake/3.22.1/bin/cmake --regenerate-during-build -S/Users/omtripathi/Desktop/dreamerscrowd/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup -B/Users/omtripathi/Desktop/dreamerscrowd/android/app/.cxx/Debug/183i22e1/armeabi-v7a
